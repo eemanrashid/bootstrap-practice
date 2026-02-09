@@ -1,0 +1,724 @@
+.box1{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: aqua;
+    margin-top: 50px;
+    transition: ease-in 4s;
+    animation-iteration-count: infinite;
+}
+.p1{
+    margin-left: 45px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box2{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: blueviolet;
+    transition: ease-in 5s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p2{
+    margin-left: 50px;
+    padding-top: 60px;
+    color: white;
+    font-size: larger;
+}
+.box3{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: burlywood;
+    transition: ease-in 6s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p3{
+    margin-left: 50px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box4{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: cadetblue;
+    transition: ease-in 7s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p4{
+    margin-left: 50px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box5{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: chocolate;
+    transition: ease-in 8s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p5{
+    margin-left: 35px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box6{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: palevioletred;
+    transition: ease-in-out 9s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p6{
+    margin-left: 50px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box7{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: peru;
+    transition: ease-in 5s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p7{
+    margin-left: 30px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box8{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: aquamarine;
+    transition: ease-in 7s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p8{
+    margin-left: 45px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box9{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: bisque;
+    transition: ease-in 6s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p9{
+    margin-left: 45px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box10{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: brown;
+    transition: ease-in 9s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p10{
+    margin-left: 35px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box11{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: dodgerblue;
+    transition: ease-in 7s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p11{
+    margin-left: 45px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box12{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: darkviolet;
+    transition: ease-in 8s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p12{
+    margin-left: 40px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box13{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: crimson;
+    transition: ease-in 4s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p13{
+    margin-left: 35px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box14{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: chartreuse;
+    transition: ease-in 7s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p14{
+    margin-left: 30px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box15{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: darkgreen;
+    transition: ease-in 6s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p15{
+    margin-left: 30px;
+    padding-top: 60px;
+    font-size: larger;   
+}
+.box16{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: cyan;
+    transition: ease-in 8s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p16{
+    margin-left: 30px;
+    padding-top: 60px;
+    font-size: larger; 
+}
+.box17{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: darkcyan;
+    transition: ease-in 4s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p17{
+    margin-left: 35px;
+    padding-top: 60px;
+    font-size: larger;  
+}
+.box18{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: darkorchid;
+    transition: ease-in 9s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p18{
+    margin-left: 15px;
+    padding-top: 60px;
+    font-size: larger;  
+}
+.box19{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: darkgoldenrod;
+    transition: ease-in 7s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p19{
+    margin-left: 30px;
+    padding-top: 60px;
+    font-size: larger;  
+}
+.box20{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: darkgrey;
+    transition: ease-in 9s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p20{
+    margin-left: 30px;
+    padding-top: 60px;
+    font-size: larger; 
+}
+.box21{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: bisque;
+    transition: ease-in 6s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p21{
+    margin-left: 30px;
+    padding-top: 60px;
+    font-size: larger; 
+}
+.box22{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: cadetblue;
+    transition: ease-in 5s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p22{
+    margin-left: 15px;
+    padding-top: 60px;
+    font-size: larger; 
+}
+.box23{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: forestgreen;
+    transition: ease-in 7s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p23{
+    margin-left: 15px;
+    padding-top: 60px;
+    font-size: larger; 
+}
+.box24{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: fuchsia;
+    transition: ease-in 9s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p24{
+    margin-left: 20px;
+    padding-top: 60px;
+    font-size: larger; 
+}
+.box25{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: darkseagreen;
+    transition: ease-in 11s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p25{
+    margin-left: 25px;
+    padding-top: 60px;
+    font-size: larger; 
+}
+.box26{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: aqua;
+    transition: ease-in 9s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p26{
+    margin-left: 30px;
+    padding-top: 60px;
+    font-size: larger;
+}
+.box27{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: brown;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p27{
+    padding-top: 60px;
+    font-size: larger;
+}
+.box28{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: chartreuse;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p28{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 10px;
+}
+.box29{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: deepskyblue;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p29{
+    padding-top: 60px;
+    font-size: larger;
+}
+.box30{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: gold;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p30{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 10px;
+}
+.box31{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: deepskyblue;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p31{
+    padding-top: 60px;
+    margin-left: 30px;
+    font-size: larger;
+}
+.box32{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: slateblue;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p32{
+    font-size: larger;
+    padding-top: 60px;
+    margin-left: 10px;
+}
+.box33{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: lightgreen;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p33{
+    padding-top: 60px;
+    font-size: larger;
+}
+.box34{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: lightblue;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p34{
+    padding-top: 60px;
+    margin-left: 15px;
+    font-size: larger;
+}
+.box35{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: deeppink;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p35{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 10px;
+}
+.box36{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: gold;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p36{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 15px;
+}
+.box37{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: aqua;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p37{
+    padding-top: 60px;
+    margin-left: 10px;
+    font-size: larger;
+}
+.box38{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: dodgerblue;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p38{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 15px;
+}
+.box39{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: darkturquoise;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p39{
+    padding-left: 60px;
+    font-size: larger;
+    margin-left: 10px;
+}
+.box40{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: blanchedalmond;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p40{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 10px;
+}
+.box41{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: aqua;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p41{
+    padding-top: 60px;
+    margin-left: 10px;
+    font-size: larger;
+}
+.box42{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: khaki;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p42{
+    padding-top: 60px;
+    font-size: larger;
+}
+.box43{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: gold;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p43{
+    padding-top: 60px;
+    font-size: larger;
+}
+.box44{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: aqua;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p44{
+    padding-top: 60px;
+    margin-left: 30px;
+    font-size: larger;
+}
+.box45{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: chartreuse;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p45{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 15px;
+}
+.box46{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: burlywood;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p46{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 15px;
+}
+.box47{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: dimgray;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p47{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 15px;
+}
+.box48{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: darkkhaki;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p48{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 15px;
+}
+.box49{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: aquamarine;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p49{
+    padding-top: 60px;
+    margin-left: 30px;
+    font-size: larger;
+}
+.box50{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: fuchsia;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p50{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 15px;
+}
+.box51{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: coral;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p51{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 35px;
+}
+.box52{
+    height: 150px;
+    width: 150px;
+    margin: 0 auto;
+    background-color: yellow;
+    transition: ease-in 15s;
+    animation-iteration-count: infinite;
+    margin-top: 50px;
+}
+.p52{
+    padding-top: 60px;
+    font-size: larger;
+    margin-left: 30px;
+}
